@@ -24,7 +24,8 @@ Hiçbir kişisel veri toplanmaz. Fotoğraflar ve yazılar yalnızca kullanıcın
 Derleme adımı yoktur, tek bir statik sayfadır.
 
 - **Yerelde:** `python3 -m http.server` çalıştırıp `http://localhost:8000` adresini aç. Yazı tiplerinin yüklenmesi için dosyayı doğrudan çift tıklayarak değil, bir sunucu üzerinden açmak gerekir.
-- **Vercel:** Repoyu içe aktar, framework olarak "Other" seç ve ayarları değiştirmeden dağıt.
+- **Firebase Hosting:** `npm install -g firebase-tools`, `firebase login`, ardından `firebase deploy`. Proje kimliği `.firebaserc` dosyasında.
+- **Vercel:** Repoyu içe aktar, framework olarak "Other" seç ve ayarları değiştirmeden dağıt. (Not: vercel.app adresleri Türkiye'de zaman zaman erişime kapanabiliyor.)
 
 ## Yazı tipleri
 
